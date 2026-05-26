@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Franco Dental</title>
+
+  <!-- Font Awesome (íconos) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header id="header">
+  <div class="nav">
+    <!-- Reemplaza "logo.png" con la ruta a tu logo real -->
+    <img src="logo.png" class="logo-img" alt="Franco Dental"
+         onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='block'">
+    <span id="logo-fallback" class="logo-text" style="display:none;">
+      FRANCO <span>Dental</span>
+    </span>
+
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#contacto" class="nav-cta">Agendar cita</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="inicio" class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-arc"></div>
+  <div class="hero-arc2"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Clínica dental de especialidad</div>
+
+    <div id="slider" style="position:relative; min-height:180px;">
+      <div class="slide active">
+        <h1>Tu sonrisa,<br>nuestra <em>pasión</em></h1>
+        <p>Especialistas en odontología moderna con tecnología de vanguardia para cuidar cada detalle de tu salud bucal.</p>
+      </div>
+      <div class="slide">
+        <h1>Resultados que<br><em>transforman</em></h1>
+        <p>Atención profesional y personalizada desde la primera consulta hasta tu sonrisa perfecta.</p>
+      </div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="#contacto" class="btn-primary">Agendar cita</a>
+      <a href="#servicios" class="btn-outline">Ver servicios</a>
+    </div>
+  </div>
+
+  <div class="scroll-hint">Explorar</div>
+</section>
+
+<!-- ============ STATS ============ -->
+<div class="stats-bar">
+  <div class="stat">
+    <div class="stat-num">2,400+</div>
+    <div class="stat-label">Pacientes atendidos</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">12</div>
+    <div class="stat-label">Años de experiencia</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">98%</div>
+    <div class="stat-label">Satisfacción</div>
+  </div>
+</div>
+
+<!-- ============ SERVICIOS ============ -->
+<section id="servicios" class="section" style="padding-left:0; padding-right:0;">
+  <div style="padding: 0 60px 60px;">
+    <div class="section-header">
+      <div class="section-label">Lo que ofrecemos</div>
+      <h2 class="section-title">Servicios especializados<br>para tu salud bucal</h2>
+    </div>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-tooth"></i></div>
+      <h3>Ortodoncia</h3>
+      <p>Alineación dental avanzada con brackets tradicionales e invisibles para todas las edades.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-star"></i></div>
+      <h3>Blanqueamiento</h3>
+      <p>Tratamientos profesionales con resultados visibles desde la primera sesión.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+      <h3>Implantes dentales</h3>
+      <p>Soluciones permanentes que imitan la función y estética de tus dientes naturales.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+      <h3>Periodoncia</h3>
+      <p>Diagnóstico y tratamiento de enfermedades de encías para proteger tu sonrisa.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-child"></i></div>
+      <h3>Odontopediatría</h3>
+      <p>Cuidado dental especializado para niños en un ambiente amigable y sin estrés.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-magic"></i></div>
+      <h3>Estética dental</h3>
+      <p>Carillas, diseño de sonrisa y tratamientos cosméticos para transformar tu apariencia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POR QUÉ ELEGIRNOS ============ -->
+<section class="section bg-cream">
+  <div class="why-layout">
+    <div class="why-img">
+      <div class="why-img-inner">
+        <!-- Reemplaza por una foto real de tu clínica -->
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80" alt="Clínica Franco Dental">
+      </div>
+      <div class="why-badge-float">
+        <div class="num">12</div>
+        <div class="lbl">Años de<br>confianza</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-label">¿Por qué elegirnos?</div>
+      <h2 class="section-title">Comprometidos<br>con tu bienestar</h2>
+      <p class="section-sub">Cada paciente merece atención de calidad en un entorno cómodo y con tecnología de primer nivel.</p>
+
+      <div class="why-items">
+        <div class="why-item">
+          <div class="why-num">01</div>
+          <div>
+            <h4>Equipos de última generación</h4>
+            <p>Radiografía digital, láser dental y CAD/CAM para tratamientos precisos y seguros.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">02</div>
+          <div>
+            <h4>Especialistas certificados</h4>
+            <p>Todo nuestro equipo cuenta con certificaciones internacionales y formación continua.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-num">03</div>
+          <div>
+            <h4>Atención personalizada</h4>
+            <p>Planes de tratamiento individualizados adaptados a tus necesidades y presupuesto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section id="equipo" class="section">
+  <div class="section-header" style="text-align:center;">
+    <div class="section-label">Conoce a quienes te cuidan</div>
+    <h2 class="section-title">Nuestro equipo de especialistas</h2>
+  </div>
+
+  <div class="team-grid">
+    <div class="team-card">
+      <img class="team-photo" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. Juan Pérez">
+      <div class="team-info">
+        <h3>Dr. Juan Pérez</h3>
+        <div class="role">Ortodoncia · Fundador</div>
+        <p>Más de 15 años corrigiendo sonrisas. Formado en la UNAM con posgrado en España.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <img class="team-photo" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dra. María López">
+      <div class="team-info">
+        <h3>Dra. María López</h3>
+        <div class="role">Estética Dental</div>
+        <p>Experta en diseño de sonrisa y carillas. Certificada por la Academia Americana de Odontología Estética.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <img class="team-photo" src="https://randomuser.me/api/portraits/men/56.jpg" alt="Dr. Carlos Ramos">
+      <div class="team-info">
+        <h3>Dr. Carlos Ramos</h3>
+        <div class="role">Implantología</div>
+        <p>Especialista con más de 800 procedimientos de implantes oseointegrados exitosos.</p>
+      </div>
+    </div>
+    <div class="team-card">
+      <img class="team-photo" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dra. Ana Torres">
+      <div class="team-info">
+        <h3>Dra. Ana Torres</h3>
+        <div class="role">Odontopediatría</div>
+        <p>Especialista en niños, creando experiencias positivas y sin miedo al dentista.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="section bg-cream">
+  <div class="contact-layout">
+    <div>
+      <div class="section-label">Estamos aquí para ti</div>
+      <h2 class="section-title">Agenda tu cita<br>hoy mismo</h2>
+      <p class="section-sub" style="margin-bottom:36px;">
+        Primera consulta de diagnóstico sin costo. Contáctanos y te atendemos a la brevedad.
+      </p>
+
+      <div class="contact-detail">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div><h4>Dirección</h4><p>Av. Principal 456, Lima, Perú</p></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div><h4>Teléfono</h4><p>+51 999 999 999</p></div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+        <div><h4>Horario</h4><p>Lun – Sáb: 9:00 am – 7:00 pm</p></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="form-group">
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Tu nombre">
+      </div>
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" placeholder="tu@correo.com">
+      </div>
+      <div class="form-group">
+        <label>Servicio de interés</label>
+        <input type="text" placeholder="Ej: Ortodoncia, Blanqueamiento...">
+      </div>
+      <div class="form-group">
+        <label>Mensaje</label>
+        <textarea placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+      </div>
+      <button class="form-submit">Enviar mensaje</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHATSAPP ============ -->
+<a href="https://wa.me/51999999999" class="whatsapp" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <img src="logo.png" class="footer-logo" alt="Franco Dental"
+       onerror="this.style.display='none'">
+  <p>© 2026 Franco Dental · Todos los derechos reservados</p>
+  <div class="footer-links">
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+    <a href="admin.html" class="footer-links" style="color:rgba(255,255,255,.3); font-size:11px;">
+  Acceso panel
+</a>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="script.js"></script>
+
+</body>
+</html>
